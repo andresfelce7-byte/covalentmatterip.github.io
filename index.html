@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Covalent Matter™ IP Trust | Strategic Divestiture</title>
+    <meta name="description" content="Proprietary mineral fortification platform for GCC heritage preservation — 100% clean-title transfer">
+    <style>
+        /* Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap');
+
+        /* CSS Variables */
+        :root {
+            --charcoal: #322D29;
+            --gold: #C5A059;
+            --cream: #F9F7F2;
+            --text: #1A1A1A;
+            --light-gray: #718096;
+            --dark-gray: #333;
+        }
+
+        /* Reset & Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            background-color: var(--cream);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: white;
+            padding: 30px 0;
+            border-bottom: 4px solid var(--gold);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        .tagline {
+            font-size: 12px;
+            color: var(--light-gray);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-top: 5px;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+            background: linear-gradient(135deg, rgba(50,45,41,0.05) 0%, rgba(197,160,89,0.03) 100%);
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            color: var(--charcoal);
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-family: 'Cinzel', serif;
+            font-size: 14px;
+            color: var(--gold);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+
+        .hero-text {
+            font-size: 18px;
+            color: var(--dark-gray);
+            max-width: 700px;
+            margin: 0 auto 40px;
+            line-height: 1.7;
+        }
+
+        /* Two-Column Section */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            font-family: 'Cinzel', serif;
+            font-size: 24px;
+            color: var(--charcoal);
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--gold);
+        }
+
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-top: 40px;
+        }
+
+        .col-content {
+            font-size: 16px;
+            color: var(--dark-gray);
+            line-height: 1.7;
+        }
+
+        .col-title {
+            font-family: 'Cinzel', serif;
+            font-size: 18px;
+            color: var(--charcoal);
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .strategic-gap {
+            font-weight: 700;
+            color: var(--charcoal);
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        /* Variant Grid */
+        .variant-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .variant-card {
+            background-color: rgba(50, 45, 41, 0.03);
+            padding: 25px;
+            border-radius: 5px;
+            border-left: 3px solid var(--gold);
+            transition: transform 0.3s ease;
+        }
+
+        .variant-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .variant-name {
+            font-family: 'Cinzel', serif;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--charcoal);
+            margin-bottom: 8px;
+        }
+
+        .variant-app {
+            font-style: italic;
+            color: var(--light-gray);
+            font-size: 14px;
+        }
+
+        /* Rationale Section */
+        .rationale {
+            background-color: white;
+            padding: 80px 0;
+        }
+
+        .rationale-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .rationale-item {
+            padding: 30px;
+            background-color: rgba(197, 160, 89, 0.05);
+            border-radius: 5px;
+            border: 1px solid rgba(197, 160, 89, 0.2);
+        }
+
+        .rationale-item-title {
+            font-family: 'Cinzel', serif;
+            font-size: 16px;
+            color: var(--charcoal);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .rationale-item-text {
+            font-size: 15px;
+            color: var(--dark-gray);
+            line-height: 1.6;
+        }
+
+        /* CTA Section */
+        .cta {
+            padding: 80px 0;
+            text-align: center;
+            background: linear-gradient(135deg, var(--charcoal) 0%, #1a1815 100%);
+            color: white;
+        }
+
+        .cta h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .cta-text {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background-color: var(--gold);
+            color: var(--charcoal);
+            font-family: 'Cinzel', serif;
+            font-size: 16px;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 3px;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #b08e4a;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(197, 160, 89, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--charcoal);
+            color: rgba(255,255,255,0.7);
+            padding: 50px 0 30px;
+            font-size: 14px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 40px;
+        }
+
+        .footer-section h3 {
+            color: white;
+            font-family: 'Cinzel', serif;
+            font-size: 16px;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .footer-section p {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .footer-section a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        .footer-section a:hover {
+            text-decoration: underline;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin-top: 30px;
+            font-size: 12px;
+            opacity: 0.6;
+        }
+
+        .disclaimer {
+            font-size: 12px;
+            color: var(--light-gray);
+            margin-top: 20px;
+            font-style: italic;
+            line-height: 1.5;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .two-col {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .variant-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 60px 0;
+            }
+
+            .section {
+                padding: 60px 0;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero-subtitle {
+                font-size: 12px;
+            }
+        }
+
+        /* Email Link Styling */
+        .email-link {
+            color: var(--gold);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .email-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div>
+                <a href="#" class="logo">COVALENT <span>MATTER</span></a>
+                <div class="tagline">Office of the Chief Architect | Strategic Divestiture</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Covalent Matter™</h1>
+            <div class="hero-subtitle">Sovereign Material Architecture for GCC Environmental Extremes</div>
+            <p class="hero-text">
+                Proprietary mineral fortification platform engineered specifically for GCC thermal extremes (ΔT 45°C cycling). 
+                100% clean-title transfer — no royalties, no post-closing obligations.
+            </p>
+            <a href="#contact" class="btn">Request Confidential Teaser</a>
+        </div>
+    </section>
+
+    <!-- Strategic Gap Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">The Strategic Gap</h2>
+            <div class="two-col">
+                <div class="col-content">
+                    <div class="col-title">European Consolidants Fail in GCC</div>
+                    <div class="strategic-gap">ΔT 45°C thermal cycling causes catastrophic failure.</div>
+                    <p>
+                        Leading silicate consolidants are engineered for temperate climates (ΔT 15°C). 
+                        In hyper-arid GCC environments (ΔT 45°C+), these materials suffer delamination, 
+                        micro-cracking, and salt-induced spalling.
+                    </p>
+                    <p style="margin-top: 15px;">
+                        Covalent Matter™ is the only platform architected specifically as an 
+                        Environmental Counter-Measure for the GCC Thermal Triad (Heat, UV, Salt).
+                    </p>
+                </div>
+                <div class="col-content">
+                    <div class="col-title">The Core Asset</div>
+                    <p>
+                        <strong>Covalent Materia Prima™</strong> — Proprietary 2K binary formulation 
+                        (Part A Active Matrix + Part B DBN Activator) delivering process-dependent 
+                        microstructures unattainable through commodity chemistry.
+                    </p>
+                    <p style="margin-top: 15px;">
+                        Six derivative variants engineered for specific GCC deployment scenarios:
+                    </p>
+                    <div class="variant-grid">
+                        <div class="variant-card">
+                            <div class="variant-name">STRATA™</div>
+                            <div class="variant-app">Heritage Restoration (AlUla/Diriyah)</div>
+                        </div>
+                        <div class="variant-card">
+                            <div class="variant-name">METALLUM™</div>
+                            <div class="variant-app">Luxury Facades (NEOM/Dubai)</div>
+                        </div>
+                        <div class="variant-card">
+                            <div class="variant-name">ALMA™</div>
+                            <div class="variant-app">Museum Glazing Protection</div>
+                        </div>
+                        <div class="variant-card">
+                            <div class="variant-name">GENESIS™</div>
+                            <div class="variant-app">Bio-Hybrid Interiors</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rationale Section -->
+    <section class="rationale">
+        <div class="container">
+            <h2 class="section-title">Acquisition Rationale</h2>
+            <div class="rationale-grid">
+                <div class="rationale-item">
+                    <div class="rationale-item-title">Strategic Sovereignty</div>
+                    <div class="rationale-item-text">
+                        Indefinite exclusivity via trade-secret protection (no 20-year patent expiration). 
+                        Enables IKTVA localization mandates without foreign licensing dependency.
+                    </div>
+                </div>
+                <div class="rationale-item">
+                    <div class="rationale-item-title">Market Scale</div>
+                    <div class="rationale-item-text">
+                        $2T+ GCC construction pipeline (2025–2030) with urgent heritage preservation 
+                        mandates (AlUla, Diriyah Gate, Lusail).
+                    </div>
+                </div>
+                <div class="rationale-item">
+                    <div class="rationale-item-title">Clean-Title Transfer</div>
+                    <div class="rationale-item-text">
+                        100% asset sale — no royalties, no earnouts, no post-closing obligations. 
+                        Buyer assumes validation risk via blinded testing protocol under NDA.
+                    </div>
+                </div>
+                <div class="rationale-item">
+                    <div class="rationale-item-title">Time-to-Market Advantage</div>
+                    <div class="rationale-item-text">
+                        TRL-5 validated concept ready for buyer-funded TRL-6 physical validation. 
+                        Avoids 3.5-year R&D development cycle (replacement cost: $11.2M).
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="contact">
+        <div class="container">
+            <h2>Request Confidential Information</h2>
+            <p class="cta-text">
+                Full technical specifications and Term Sheet available under mutual NDA. 
+                Execute NDA to access the Technical Data Room.
+            </p>
+            <a href="mailto:andres@covalentmatterip.com?subject=Covalent Matter IP Inquiry - NDA Request" class="btn">Contact Chief Architect</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Covalent Matter IP Trust</h3>
+                    <p>Office of the Chief Architect</p>
+                    <p>Strategic divestiture of proprietary mineral fortification IP portfolio</p>
+                    <p style="margin-top: 15px;">
+                        <strong>Email:</strong> <a href="mailto:andres@covalentmatterip.com" class="email-link">andres@covalentmatterip.com</a>
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h3>Target Acquirers</h3>
+                    <p>• PIF Heritage (Diriyah Gate Authority)</p>
+                    <p>• Royal Commission for AlUla (RCU)</p>
+                    <p>• Mubadala Infrastructure</p>
+                    <p>• QIA Real Estate</p>
+                    <p>• Ithmar Holding (Duqm SEZ)</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Transaction Terms</h3>
+                    <p>• Valuation: $3.25M – $7.5M USD</p>
+                    <p>• Structure: 100% cash at closing</p>
+                    <p>• Process: Buyer-funded validation under NDA</p>
+                    <p>• Timeline: Q2 2026 closing target</p>
+                </div>
+            </div>
+            <div class="disclaimer">
+                <strong>LIABILITY DISCLAIMER:</strong> All performance metrics derived from TRL-5 computational 
+                modeling (Halpin-Tsai, FEA thermal stress analysis). No third-party physical validation completed. 
+                Asset delivered as pure trade-secret protected IP — no patents filed. Buyer assumes all validation 
+                risk and costs. Seller makes no guarantees regarding commercial scalability or field performance.
+            </div>
+            <div class="copyright">
+                &copy; 2026 Covalent Matter IP Trust. All Rights Reserved. | CONFIDENTIAL — FOR QUALIFIED PARTIES ONLY
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
